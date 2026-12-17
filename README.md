@@ -19,3 +19,7 @@ Pequeño sitio web estático hecho con **HTML y CSS** en el CFGS de Desarrollo d
 ## Autor
 
 Juan David Caicedo Moreno · Estudiante de DAM en Linkia FP (Barcelona)
+
+## Ver la web
+
+Publicada con GitHub Pages: https://juandavidcaicedo.github.io/diari-musica-urbana/
